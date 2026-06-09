@@ -1,0 +1,10 @@
+mne
+pyedflib
+pandas
+numpy
+scipy
+matplotlib
+scikit-learn
+tqdm
+openpyxl
+ipykernel
